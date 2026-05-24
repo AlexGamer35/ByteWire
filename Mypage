@@ -3,5 +3,5 @@ git init
 git add README.md
 git commit -m "first commit"
 git branch -M main
-git remote add origin https://github.com/AlexGamer35/ByteWire.git
+git remote add origin https://github.com/bytewire35.wordpress.com/ByteWire.git
 git push -u origin main
